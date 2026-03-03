@@ -63,7 +63,7 @@ body {
 .content-wrapper-video {
     background: #F5F5F5;
     border-radius: 20px;
-    padding: 40px 50px;
+    padding: 20px;
     max-width: 1600px;
     width: 95%;
     max-height: 90vh;
@@ -180,7 +180,6 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 30px;
-    margin-top: 30px;
 }
 
 .preview-column {
