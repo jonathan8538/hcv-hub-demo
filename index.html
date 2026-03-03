@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HCV Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="slideshow-container">
+      <!-- Slide 1: Title & Value Proposition -->
+      <div class="slide active">
+        <div class="content-wrapper">
+          <h1 class="main-title">HCV Hub</h1>
+          <h2 class="subtitle">
+            AI-Powered | Enhanced quality & efficiency for Nature & Biodiversity Team
+          </h2>
+          <div class="value-props">
+            <div class="prop-item">
+              <span class="icon">✓</span>
+              <p>Automated assessment with detailed analysis</p>
+            </div>
+            <div class="prop-item">
+              <span class="icon">✓</span>
+              <p>Instant identification of gaps & improvement areas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="slide">
+        <div class="content-wrapper">
+          <h2 class="slide-title">The Challenge</h2>
+          <div class="challenge-content">
+            <div class="challenge-box">
+              <h3>Manual HCV Report Reviews</h3>
+              <ul class="challenge-list">
+                <li>Time-intensive evaluation process</li>
+                <li>Multiple revision cycles</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Slide 3: Report & Knowledge Base Combined -->
+      <div class="slide">
+        <div class="content-wrapper-wide">
+          <h2 class="slide-title">HCV Report & AI Knowledge Base</h2>
+          <div class="combined-preview">
+            <div class="preview-column">
+              <h3 class="section-heading">Sample Report</h3>
+              <div class="report-images-compact">
+                <div class="report-image-container-compact">
+                  <img
+                    src="assets/report cover.png"
+                    alt="Report Cover"
+                    class="report-img-compact"
+                  />
+                </div>
+                <!-- <div class="report-image-container-compact">
+                  <img
+                    src="assets/report section evaluated.png"
+                    alt="Report Sections"
+                    class="report-img-compact"
+                  />
+                </div> -->
+              </div>
+            </div>
+            <div class="preview-column">
+              <h3 class="section-heading">Knowledge Base</h3>
+              <div class="kb-preview-compact">
+                <div class="kb-doc-header-compact">
+                  <div class="doc-icon-small">📋</div>
+                  <div class="doc-info-compact">
+                    <p class="doc-name-compact">
+                      Daftar Pertanyaan Evaluasi per BAB
+                    </p>
+                    <p class="doc-desc-compact">
+                      Review checklist for each section
+                    </p>
+                  </div>
+                </div>
+                <div class="kb-highlights-compact">
+                  <div class="kb-highlight-item-compact">
+                    <span class="highlight-icon-small">✓</span>
+                    <p>Section-specific criteria</p>
+                  </div>
+                  <div class="kb-highlight-item-compact">
+                    <span class="highlight-icon-small">✓</span>
+                    <p>Gap identification</p>
+                  </div>
+                  <div class="kb-highlight-item-compact">
+                    <span class="highlight-icon-small">✓</span>
+                    <p>Continuously updated</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4: Demo Video -->
+      <div class="slide">
+        <div class="content-wrapper-video">
+          <!-- <h2 class="slide-title-video">See HCV Hub in Action</h2> -->
+          <div class="video-container-large">
+            <video id="demoVideo" controls>
+              <source src="assets/hcv.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <p class="video-caption-large">
+            Upload report → AI analyzes → Receive detailed feedback
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="navigation">
+        <button class="nav-btn prev" onclick="changeSlide(-1)">‹</button>
+        <div class="slide-indicators" id="indicators"></div>
+        <button class="nav-btn next" onclick="changeSlide(1)">›</button>
+      </div>
+
+      <!-- Slide Counter -->
+      <div class="slide-counter">
+        <span id="currentSlide">1</span> / <span id="totalSlides">5</span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

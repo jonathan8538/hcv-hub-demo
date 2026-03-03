@@ -1,0 +1,4 @@
+This AI tool is specifically tailored to assist the Nature & Biodiversity Team (will be referred to as “users”) in evaluating High Conservation Value (HCV) reports.
+It leverages a knowledge base built from commonly observed report feedback per section, which can be uploaded and managed as needed. Once the knowledge base is populated, new HCV reports can be uploaded for automated evaluation.
+AI will analyze each section of the report against the corresponding feedback criteria, helping reviewers identify gaps or areas requiring improvements. This process enhances both the quality and efficiency of HCV report assessments.
+By identifying potential issues early, this tool reduces the likelihood of reports being returned for revision, helping to avoid additional review cycles and its associated costs.
