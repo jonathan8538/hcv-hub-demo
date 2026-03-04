@@ -37,9 +37,21 @@ function goToSlide(slideIndex) {
     updateSlideCounter();
     updateNavigationButtons();
     
-    // Pause video when leaving video slide
-    const videos = document.querySelectorAll('video');
-    videos.forEach(video => video.pause());
+    const video = document.getElementById('demoVideo');
+    if (currentSlide === 3 && video) {
+        video.play();
+    }
+}
+
+const video = document.getElementById('demoVideo');
+if (video) {
+    video.addEventListener('click', () => {
+        if (video.paused) {
+            video.play();
+        } else {
+            video.pause();
+        }
+    });
 }
 
 // Update indicators

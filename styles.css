@@ -52,11 +52,11 @@ body {
 .content-wrapper-wide {
     background: #F5F5F5;
     border-radius: 20px;
-    padding: 50px 60px;
+    padding: 15px;
     max-width: 1400px;
     width: 92%;
-    max-height: 85vh;
-    overflow-y: auto;
+    max-height: 90vh;
+    overflow: hidden;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
 }
 
@@ -67,7 +67,7 @@ body {
     max-width: 1600px;
     width: 95%;
     max-height: 90vh;
-    overflow-y: auto;
+    overflow: hidden;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
 }
 
@@ -124,9 +124,9 @@ body {
 
 /* Slide 2: Challenge */
 .slide-title {
-    font-size: 2.8rem;
+    font-size: 1.5rem;
     color: #B85C5C;
-    margin-bottom: 40px;
+    margin-bottom: 10px;
     text-align: center;
     font-weight: 600;
 }
@@ -175,6 +175,142 @@ body {
     border-bottom: none;
 }
 
+/* Slide 2: Report Images Side by Side */
+.report-images-side-by-side {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    overflow: hidden;
+}
+
+/* .report-image-container-large {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+} */
+
+/* .report-image-container-large:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(184, 92, 92, 0.2);
+} */
+
+.report-img-large {
+    display: block;
+    width: 100%;
+    height: 70vh;
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.image-caption-large {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 1.15rem;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Slide 3: Knowledge Base Side by Side */
+.kb-layout-side-by-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.kb-image-container {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.kb-img-large {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    display: block;
+}
+
+.kb-description-container {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.kb-doc-header-side {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: #FFF5F5;
+    border-radius: 10px;
+}
+
+.doc-icon-large {
+    font-size: 3rem;
+    margin-right: 20px;
+}
+
+.doc-info-side {
+    flex: 1;
+}
+
+.doc-name-large {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #B85C5C;
+    margin-bottom: 8px;
+}
+
+.doc-desc-large {
+    font-size: 1.05rem;
+    color: #666;
+}
+
+.kb-highlights-side {
+    display: grid;
+    gap: 15px;
+}
+
+.kb-highlight-item-side {
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    background: #F9F9F9;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.kb-highlight-item-side:hover {
+    background: #FFF5F5;
+    transform: translateX(5px);
+}
+
+.highlight-icon-large {
+    font-size: 1.5rem;
+    color: #B85C5C;
+    margin-right: 18px;
+    font-weight: bold;
+}
+
+.kb-highlight-item-side p {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 0;
+}
+
 /* Slide 3: Combined Report & KB Preview */
 .combined-preview {
     display: grid;
@@ -187,6 +323,7 @@ body {
     border-radius: 12px;
     padding: 25px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    max-height: 80vh;
 }
 
 .section-heading {
@@ -524,14 +661,36 @@ body {
 .video-container-large {
     text-align: center;
     margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    max-width: 90vw;
+}
+
+.video-crop {
+    overflow: hidden;
+    margin: -3%  0 -3% 0;
+    position: relative;
+}
+
+.video-crop.paused::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(128, 128, 128, 0.3);
+    pointer-events: none;
 }
 
 .video-container-large video {
     width: 100%;
-    max-width: 1400px;
-    border-radius: 12px;
+    height: 90vh;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
     background: #000;
+    display: block;
+    object-fit: contain;
+    cursor: pointer;
 }
 
 .video-caption-large {
